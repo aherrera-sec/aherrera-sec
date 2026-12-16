@@ -1,16 +1,32 @@
-## Hi there 👋
+# Adrian Herrera
 
-<!--
-**aherrera-sec/aherrera-sec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity Student at University of Oregon
 
-Here are some ideas to get you started:
+I'm a cybersecurity student interested in network security,
+threat detection, and defensive security. I enjoy building
+practical tools and exploring how systems work.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Technical Skills
+
+- **Languages:** Python
+- **Operating Systems:** Linux, Windows
+- **Tools & Hardware:** Git, GitHub, Raspberry Pi
+
+### Projects
+
+- **PingGuard** — A Python-based network monitoring tool
+  built on a Raspberry Pi.
+- **StudyBlocks** — A collaborative student productivity
+  application designed to simplify academic planning.
+
+### Currently Learning
+
+- Network security and traffic analysis
+- Security automation with Python
+- CompTIA Security+ fundamentals
+
+---
+
+[LinkedIn](https://www.linkedin.com/in/adrian-herrera-3b6654348/)
